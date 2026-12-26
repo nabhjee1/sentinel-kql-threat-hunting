@@ -1,0 +1,9 @@
+// Purpose: Detect brute-force / password-spraying activity (Windows Event ID 4625)
+// MITRE ATT&CK: T1110 - Brute Force
+// Lab Finding: 18,163 failed logons targeting SOC-FW-RDP and SHIR-Hive
+
+SecurityEvent
+| where EventID == 4625
+| summarize FailedCount = count() by Computer, Account, IpAddress
+| order by FailedCount desc
+| take 15
