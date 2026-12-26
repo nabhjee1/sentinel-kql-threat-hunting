@@ -35,7 +35,7 @@ Starting from a single **Defense Evasion alert** (`NRT Security Event log cleare
 | **MITRE ATT&CK** | `T1070.001` — Indicator Removal: Clear Windows Event Logs |
 | **Severity / Status** | Medium / Triaged & Escalated |
 
-![Alert Details 1102](screenshots/01_alert_details_1102.png)
+![Alert Details 1102](screenshots/Alert_details_1102.png.png)
 
 ---
 
