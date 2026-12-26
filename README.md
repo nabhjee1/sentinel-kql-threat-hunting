@@ -59,7 +59,7 @@ SecurityEvent
 | take 15
 ```
 
-![Brute Force 4625](screenshots/02_brute_force_4625.png)
+![Brute Force 4625](Brute_force_4625.png)
 
 ### 3. False-Positive Triage (`Event ID 4698` — Scheduled Tasks)
 Two scheduled task creations fired seconds before the log wipe. Parsing the XML inside `EventData` confirmed both were **benign built-in Windows Update tasks** (`UpdateOrchestrator`), not attacker persistence.
