@@ -1,0 +1,8 @@
+// Purpose: Pivot to CrowdStrike EDR telemetry after Event ID 1102 cleared SecurityEvent logs on win11a
+// MITRE ATT&CK: T1204.002, T1003.001, T1071.001, T1005
+// Lab Finding: Full kill chain across win11a (mirage), srv-file01 (jliu), and it-ws01 (jliu)
+
+CrowdStrikeDetections
+| project CreatedTimestamp, HostInfo, UserName, Name, Tactic, TechniqueId, Cmdline, PatternDispositionDescription, MaxSeverityDisplayName, Status
+| order by CreatedTimestamp asc
+| take 10
