@@ -96,7 +96,7 @@ CrowdStrikeDetections
 | **1:46:48 PM** | `it-ws01` (`10.0.1.53`) | `jliu` | Collection (`T1005`) | `xcopy "C:\Users\*\Documents\*.docx" C:\Temp\staging` | **Killed Process** (Medium) |
 | **1:48:00 PM** | `it-ws01` (`10.0.1.53`) | `jliu` | Collection (`T1005`) | `xcopy "C:\Users\*\Documents\*.docx" C:\Temp\staging` | Detected (Medium) |
 
-![CrowdStrike_Detection_Results](Query_Results_CSV/Crowdstrike_Detections_Results.csv)
+[CrowdStrike_Detection_Results](Query_Results_CSV/CrowdStrike_Detections_Results.csv)
 ---
 
 ## Remediation & Hardening Recommendations
