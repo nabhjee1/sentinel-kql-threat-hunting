@@ -1,0 +1,9 @@
+// Purpose: Parse XML EventData for newly created scheduled tasks (Event ID 4698)
+// MITRE ATT&CK: T1053.005 - Scheduled Task/Job
+// Lab Finding: False Positive — benign Windows UpdateOrchestrator tasks
+
+SecurityEvent
+| where EventID == 4698
+| parse EventData with * '<Data Name="TaskName">' TaskName '</Data>' *
+| parse EventData with * '<Data Name="SubjectUserName">' SubjectUserName '</Data>' *
+| project TimeGenerated, Computer, SubjectUserName, TaskName
