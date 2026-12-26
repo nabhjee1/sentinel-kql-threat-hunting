@@ -75,7 +75,7 @@ SecurityEvent
 - `VictimPc.Contoso.Azure` (`VICTIMPC$`): `\Microsoft\Windows\UpdateOrchestrator\Universal Orchestrator Start`
 - `SOC-FW-RDP` (`SOC-FW-RDP$`): `\Microsoft\Windows\UpdateOrchestrator\AC Power Download`
 
-![False Positive 4698](screenshots/03_false_positive_4698.png)
+![False Positive 4698](False_positive_4698.png)
 
 ### 4. Reconstruct the Full Kill Chain (`CrowdStrikeDetections`)
 Because `win11a` only retained 1 event (`1102`) in `SecurityEvent`, I pivoted to **CrowdStrike EDR telemetry**:
