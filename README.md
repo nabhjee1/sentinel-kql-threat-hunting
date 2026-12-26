@@ -35,7 +35,7 @@ Starting from a single **Defense Evasion alert** (`NRT Security Event log cleare
 | **MITRE ATT&CK** | `T1070.001` — Indicator Removal: Clear Windows Event Logs |
 | **Severity / Status** | Medium / Triaged & Escalated |
 
-![Alert Details 1102](Alert_details_1102.png)
+![Alert Details 1102](screenshots/Alert_details_1102.png)
 
 ---
 
@@ -59,7 +59,7 @@ SecurityEvent
 | take 15
 ```
 
-![Brute Force 4625](Brute_force_4625_1.png)
+![Brute Force 4625](screenshots/Brute_force_4625_1.png)
 
 ### 3. False-Positive Triage (`Event ID 4698` — Scheduled Tasks)
 Two scheduled task creations fired seconds before the log wipe. Parsing the XML inside `EventData` confirmed both were **benign built-in Windows Update tasks** (`UpdateOrchestrator`), not attacker persistence.
@@ -75,7 +75,7 @@ SecurityEvent
 - `VictimPc.Contoso.Azure` (`VICTIMPC$`): `\Microsoft\Windows\UpdateOrchestrator\Universal Orchestrator Start`
 - `SOC-FW-RDP` (`SOC-FW-RDP$`): `\Microsoft\Windows\UpdateOrchestrator\AC Power Download`
 
-![False Positive 4698](False_positive_4698.png)
+![False Positive 4698](screenshots/False_positive_4698.png)
 
 ### 4. Reconstruct the Full Kill Chain (`CrowdStrikeDetections`)
 Because `win11a` only retained 1 event (`1102`) in `SecurityEvent`, I pivoted to **CrowdStrike EDR telemetry**:
