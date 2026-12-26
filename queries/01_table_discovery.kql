@@ -1,0 +1,6 @@
+// Purpose: Discover all ingested log tables and row counts in law-sentinel-lab
+// Use case: Initial scoping before beginning a threat hunt
+
+search *
+| summarize Count = count() by $table
+| order by Count desc
